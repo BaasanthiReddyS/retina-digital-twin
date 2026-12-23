@@ -1,0 +1,9 @@
+data/
+outputs/
+smoke/
+__pycache__/
+*.pyc
+*.npz
+*.npy
+*.pt
+!weights/twin_model.pt

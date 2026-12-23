@@ -1,0 +1,19 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+scikit-image>=0.22
+statsmodels>=0.14
+torch>=2.2
+segmentation-models-pytorch>=0.3.3
+opencv-python-headless>=4.8
+pillow>=10
+matplotlib>=3.8
+openpyxl>=3.1
+plotly>=5.20
+imageio>=2.33
+imageio-ffmpeg>=0.4.9
+# optional
+lpips            # Phase 3b perceptual image metric
+kaleido          # nicer 3D video frames (needs Chrome); a matplotlib renderer is used otherwise
+h5py             # only if your Duke files are MATLAB v7.3

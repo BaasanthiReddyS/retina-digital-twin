@@ -1,0 +1,200 @@
+{
+  "n_eyes": 56,
+  "n_patients": 47,
+  "outer_folds": 5,
+  "ensemble": 3,
+  "epochs": 300,
+  "long_horizon": {
+    "LOCF": {
+      "cst": "142.6 [117.09, 172.12]",
+      "fluid": "0.9 [0.70, 1.12]",
+      "R2_dCST": NaN,
+      "p_vs_twin_holm": 0.0
+    },
+    "cohort_mean": {
+      "cst": "88.0 [72.62, 107.37]",
+      "fluid": "0.6 [0.54, 0.79]",
+      "R2_dCST": -0.0683,
+      "p_vs_twin_holm": 0.0013
+    },
+    "ridge": {
+      "cst": "59.1 [49.16, 68.89]",
+      "fluid": "0.3 [0.26, 0.40]",
+      "R2_dCST": 0.5023,
+      "p_vs_twin_holm": 0.0795
+    },
+    "twin": {
+      "cst": "63.3 [50.91, 74.38]",
+      "fluid": "0.3 [0.28, 0.43]",
+      "R2_dCST": 0.4376,
+      "p_vs_twin_holm": NaN
+    }
+  },
+  "next_visit": {
+    "cohort_step": {
+      "cst": "24.8 [18.48, 27.72]",
+      "height": "31.7 [25.74, 35.45]",
+      "fluid": "0.1 [0.09, 0.15]",
+      "p_vs_twin_holm": 0.3917
+    },
+    "copy_last_visit": {
+      "cst": "24.3 [17.63, 27.60]",
+      "height": "31.9 [25.74, 35.50]",
+      "fluid": "0.1 [0.08, 0.14]",
+      "p_vs_twin_holm": 0.0896
+    },
+    "twin": {
+      "cst": "34.2 [26.15, 38.98]",
+      "height": "37.4 [31.75, 42.47]",
+      "fluid": "0.2 [0.14, 0.20]",
+      "p_vs_twin_holm": 0.0
+    },
+    "twin_blend": {
+      "cst": "24.6 [17.95, 27.97]",
+      "height": "31.6 [25.53, 35.27]",
+      "fluid": "0.1 [0.09, 0.15]",
+      "p_vs_twin_holm": NaN
+    }
+  },
+  "blend_params": [
+    {
+      "fold": 0,
+      "tau": 32,
+      "w_inf": 1.0,
+      "inner_cst": 32.00426880454048,
+      "inner_cst_pure_twin": 37.977848014409986,
+      "inner_cst_last_scan": 39.523641921682064
+    },
+    {
+      "fold": 1,
+      "tau": 64,
+      "w_inf": 0.75,
+      "inner_cst": 44.94364644765138,
+      "inner_cst_pure_twin": 57.87785100767023,
+      "inner_cst_last_scan": 49.19674526554717
+    },
+    {
+      "fold": 2,
+      "tau": 64,
+      "w_inf": 0.75,
+      "inner_cst": 41.56698695275449,
+      "inner_cst_pure_twin": 57.52940855714413,
+      "inner_cst_last_scan": 45.21412517688729
+    },
+    {
+      "fold": 3,
+      "tau": 64,
+      "w_inf": 1.0,
+      "inner_cst": 41.833121369485255,
+      "inner_cst_pure_twin": 53.995781924491595,
+      "inner_cst_last_scan": 46.24809675876784
+    },
+    {
+      "fold": 4,
+      "tau": 32,
+      "w_inf": 0.25,
+      "inner_cst": 40.43706998685917,
+      "inner_cst_pure_twin": 65.66319228669009,
+      "inner_cst_last_scan": 42.44800566511591
+    }
+  ],
+  "restart": {
+    "k=0": {
+      "LOCF": {
+        "cst": "142.6 [117.09, 172.12]",
+        "p_vs_ref_holm": 0.0
+      },
+      "twin": {
+        "cst": "63.3 [50.91, 74.38]",
+        "p_vs_ref_holm": NaN
+      }
+    },
+    "k=1": {
+      "LOCF": {
+        "cst": "66.1 [51.39, 83.38]",
+        "p_vs_ref_holm": 0.0015
+      },
+      "twin": {
+        "cst": "55.4 [43.44, 61.79]",
+        "p_vs_ref_holm": 0.4147
+      },
+      "twin_blend": {
+        "cst": "55.3 [42.39, 69.56]",
+        "p_vs_ref_holm": NaN
+      }
+    },
+    "k=2": {
+      "LOCF": {
+        "cst": "56.5 [41.98, 70.86]",
+        "p_vs_ref_holm": 0.348
+      },
+      "twin": {
+        "cst": "55.8 [44.34, 62.63]",
+        "p_vs_ref_holm": 0.0517
+      },
+      "twin_blend": {
+        "cst": "50.3 [38.82, 62.23]",
+        "p_vs_ref_holm": NaN
+      }
+    }
+  },
+  "segmentation": {
+    "CST": {
+      "n": 930,
+      "pearson_r": 0.9852016824700676,
+      "MAE_um": 14.384275325652093,
+      "bias_um": 12.596279398600261,
+      "LoA_um": 31.02928862393449
+    },
+    "IRF": {
+      "n": 112,
+      "positives": 109,
+      "AUROC": 0.9159021406727827,
+      "AUROC_95CI": [
+        0.7611940298507462,
+        1.0
+      ]
+    },
+    "SRF": {
+      "n": 112,
+      "positives": 26,
+      "AUROC": 0.6393112701252236,
+      "AUROC_95CI": [
+        0.5314785289115647,
+        0.7563123171706354
+      ]
+    }
+  },
+  "image_metrics": {
+    "SSIM": {
+      "copy_last_visit": 0.3935,
+      "twin": 0.3879,
+      "twin_blend": 0.3947
+    },
+    "PSNR": {
+      "copy_last_visit": 18.0773,
+      "twin": 17.7079,
+      "twin_blend": 18.1199
+    },
+    "LPIPS": {
+      "copy_last_visit": 0.2751,
+      "twin": 0.2831,
+      "twin_blend": 0.2767
+    },
+    "p_SSIM": {
+      "copy_last_visit": null,
+      "twin": 1.42762e-05,
+      "twin_blend": 1.58e-08
+    },
+    "p_PSNR": {
+      "copy_last_visit": null,
+      "twin": 1.84831e-05,
+      "twin_blend": 5.3226e-06
+    },
+    "p_LPIPS": {
+      "copy_last_visit": null,
+      "twin": 3.5e-09,
+      "twin_blend": 0.0001537783
+    }
+  }
+}
