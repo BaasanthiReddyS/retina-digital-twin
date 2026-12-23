@@ -31,7 +31,7 @@ scan volume -> segmentation -> thickness maps -> latent state z(t)
 ## Setup
 
 ```bash
-git clone <your-repo-url> && cd octtwin-dme
+git clone https://github.com/BaasanthiReddyS/retina-digital-twin.git && cd retina-digital-twin
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
